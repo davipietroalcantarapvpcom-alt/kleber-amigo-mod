@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "kleber",
+  "version": "${version}",
+  "name": "Kleber.jar",
+  "description": "Mod de terror: um amigo chamado Kleber.",
+  "authors": ["Você"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.kleber.mod.KleberMod"],
+    "client": ["com.kleber.mod.client.KleberClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

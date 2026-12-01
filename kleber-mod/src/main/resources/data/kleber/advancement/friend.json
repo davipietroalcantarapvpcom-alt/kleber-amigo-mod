@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "id": "minecraft:player_head" },
+    "title": { "text": "Você virou amigo de Kleber" },
+    "description": { "text": "Ele disse que agora vocês são amigos... para sempre." },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": { "friend": { "trigger": "minecraft:impossible" } }
+}
