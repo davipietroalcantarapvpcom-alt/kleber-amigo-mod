@@ -17,7 +17,6 @@ import net.minecraft.registry.tag.ItemTags;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.server.world.ServerWorld;
-import net.minecraft.sound.SoundCategory;
 import net.minecraft.sound.SoundEvent;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
@@ -110,7 +109,7 @@ public class KleberManager {
     }
 
     static void snd(ServerPlayerEntity p, String id, float vol, float pitch) {
-        p.playSound(SoundEvent.of(Identifier.of("minecraft", id)), SoundCategory.MASTER, vol, pitch);
+        p.playSound(SoundEvent.of(Identifier.of("minecraft", id)), vol, pitch);
     }
 
     void say(ServerPlayerEntity p, St st, String msg) {
