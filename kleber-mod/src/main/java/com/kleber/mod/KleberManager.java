@@ -110,7 +110,7 @@ public class KleberManager {
     }
 
     static void snd(ServerPlayerEntity p, String id, float vol, float pitch) {
-        p.playSoundToPlayer(SoundEvent.of(Identifier.of("minecraft", id)), SoundCategory.MASTER, vol, pitch);
+        p.playSound(SoundEvent.of(Identifier.of("minecraft", id)), SoundCategory.MASTER, vol, pitch);
     }
 
     void say(ServerPlayerEntity p, St st, String msg) {
